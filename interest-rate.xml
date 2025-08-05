@@ -4,8 +4,9 @@
      <provider>Interest Rater</provider>
      <description>A tool to see the current interest rate</description>
      <extensionpoint>
-          <location>REPORTING_VIEW</location>
+          <location>EXTENSION_MENU</location>
           <label>Interest Rates</label>
           <url>https://interestrater.herokuapp.com/</url>
      </extensionpoint>
+
 </app>
